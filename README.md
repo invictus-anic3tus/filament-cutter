@@ -42,3 +42,5 @@ As easy as that!
 ## Contributing
 
 Have an issue? PRs welcome! Can't CAD? Contact me via my profile's contact info and I'll check it out.
+
+<img width="560" height="995" alt="image" src="https://github.com/user-attachments/assets/1a0b4855-dbc7-4255-bcea-cb4f993eb283" />
